@@ -1,0 +1,19 @@
+APP ANDROID - Scanner de Rede (agente em segundo plano)
+
+OPCAO A - sem Android Studio (o GitHub gera o APK):
+1) Crie um repositorio PRIVADO no GitHub (ex.: scanner-rede-app), vazio.
+2) Nesta pasta (ScannerRede), no PowerShell:
+     git init
+     git add .
+     git commit -m "app scanner de rede"
+     git branch -M main
+     git remote add origin https://github.com/SEU-USUARIO/scanner-rede-app.git
+     git push -u origin main
+3) No GitHub: aba Actions > "Gerar APK" > espere ficar verde (uns 3-6 min).
+4) Abra a execucao > Artifacts > baixe "scanner-rede-apk" (zip com app-debug.apk).
+5) Envie o APK para o celular e instale (permita "instalar apps desconhecidos").
+
+OPCAO B - Android Studio: File > Open > esta pasta > Run (ou Build > Build APK(s)).
+
+USAR: abra o app, preencha endereco do painel e senha, toque em "Iniciar agente em segundo plano",
+aceite a notificacao e permita ignorar a otimizacao de bateria.
